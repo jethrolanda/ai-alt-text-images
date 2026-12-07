@@ -2,7 +2,7 @@
 Contributors: jethrolanda
 Tags: accessibility, alt-text, images, ai, media-library
 Requires at least: 7.0.0
-Tested up to: 7.1.5
+Tested up to: 7.1
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later

@@ -70,8 +70,7 @@ class Scripts {
 		);
 		wp_set_script_translations(
 			'ai-alt-text-images-admin',
-			'ai-alt-text-images',
-			AATI_PLUGIN_DIR . 'languages'
+			'ai-alt-text-images'
 		);
 	}
 }

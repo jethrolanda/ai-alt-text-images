@@ -1,0 +1,16 @@
+{
+  "name": "ai-alt-text-images-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build tooling for the AI Alt Text Images admin interface.",
+  "license": "GPL-2.0-or-later",
+  "author": "Jethro Landa",
+  "type": "commonjs",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^35.0.0"
+  }
+}
